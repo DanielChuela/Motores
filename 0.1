@@ -1,0 +1,135 @@
+int in1 = 12;
+int in2 = 11;
+int in3 = 10;
+int in4 = 9;
+int in5 = 8;
+int in6 = 7;
+int in7 = 6;
+int in8 = 5;
+int b1 = 2;
+int b2 = 3;
+int b3 = 4;
+int b4 = A0;
+
+void setup()
+{
+  pinMode(in1, OUTPUT);
+  pinMode(in2, OUTPUT);
+  pinMode(in3, OUTPUT);
+  pinMode(in4, OUTPUT);
+  pinMode(in5, OUTPUT);
+  pinMode(in6, OUTPUT);
+  pinMode(in7, OUTPUT);
+  pinMode(in8, OUTPUT);
+  pinMode(b1, INPUT_PULLUP);
+  pinMode(b2, INPUT_PULLUP);
+  pinMode(b3, INPUT_PULLUP);
+  pinMode(b4, INPUT_PULLUP);
+}
+
+void loop()
+{
+  if (digitalRead(b1) == LOW) {
+    // Avanzar
+    digitalWrite(in1, HIGH);
+    digitalWrite(in2, LOW);
+    digitalWrite(in3, HIGH);
+    digitalWrite(in4, LOW);
+    digitalWrite(in5, HIGH);
+    digitalWrite(in6, LOW);
+    digitalWrite(in7, HIGH);
+    digitalWrite(in8, LOW);
+    delay(3000);
+  }
+  
+  else if (digitalRead(b2) == LOW) {
+    // Retroceder
+    digitalWrite(in1, LOW);
+    digitalWrite(in2, HIGH);
+    digitalWrite(in3, LOW);
+    digitalWrite(in4, HIGH);
+    digitalWrite(in5, LOW);
+    digitalWrite(in6, HIGH);
+    digitalWrite(in7, LOW);
+    digitalWrite(in8, HIGH);
+    delay(3000);
+  }
+  
+  else if (digitalRead(b3) == LOW) {
+  // Girar Derecha
+    digitalWrite(in1, HIGH);
+    digitalWrite(in2, LOW);
+    digitalWrite(in3, HIGH);
+    digitalWrite(in4, LOW);
+    digitalWrite(in5, HIGH);
+    digitalWrite(in6, LOW);
+    digitalWrite(in7, HIGH);
+    digitalWrite(in8, LOW);
+    delay(2000);
+
+    digitalWrite(in1, LOW);
+    digitalWrite(in2, LOW);
+    digitalWrite(in3, HIGH);
+    digitalWrite(in4, LOW);
+    digitalWrite(in5, LOW);
+    digitalWrite(in6, LOW);
+    digitalWrite(in7, LOW);
+    digitalWrite(in8, LOW);
+    delay(1500);
+    
+    digitalWrite(in1, HIGH);
+    digitalWrite(in2, LOW);
+    digitalWrite(in3, HIGH);
+    digitalWrite(in4, LOW);
+    digitalWrite(in5, HIGH);
+    digitalWrite(in6, LOW);
+    digitalWrite(in7, HIGH);
+    digitalWrite(in8, LOW);
+    delay(2000);
+  }
+  
+  else if (digitalRead(b4) == LOW) {
+  // Girar Izquierda
+    digitalWrite(in1, HIGH);
+    digitalWrite(in2, LOW);
+    digitalWrite(in3, HIGH);
+    digitalWrite(in4, LOW);
+    digitalWrite(in5, HIGH);
+    digitalWrite(in6, LOW);
+    digitalWrite(in7, HIGH);
+    digitalWrite(in8, LOW);
+    delay(2000);
+
+    digitalWrite(in1, HIGH);
+    digitalWrite(in2, LOW);
+    digitalWrite(in3, LOW);
+    digitalWrite(in4, LOW);
+    digitalWrite(in5, LOW);
+    digitalWrite(in6, LOW);
+    digitalWrite(in7, LOW);
+    digitalWrite(in8, LOW);
+    delay(1500);
+    
+    digitalWrite(in1, HIGH);
+    digitalWrite(in2, LOW);
+    digitalWrite(in3, HIGH);
+    digitalWrite(in4, LOW);
+    digitalWrite(in5, HIGH);
+    digitalWrite(in6, LOW);
+    digitalWrite(in7, HIGH);
+    digitalWrite(in8, LOW);
+    delay(2000);
+  }
+
+  else {
+    // Detener motores
+    digitalWrite(in1, LOW);
+    digitalWrite(in2, LOW);
+    digitalWrite(in3, LOW);
+    digitalWrite(in4, LOW);
+    digitalWrite(in5, LOW);
+    digitalWrite(in6, LOW);
+    digitalWrite(in7, LOW);
+    digitalWrite(in8, LOW);
+  }
+}
